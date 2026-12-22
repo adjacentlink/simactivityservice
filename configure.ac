@@ -32,7 +32,7 @@ AC_COPYRIGHT([
  See toplevel COPYING for more information.
 ])
 
-AC_INIT([simactivityservice],[0.0.3],[emane at adjacent link dot com])
+AC_INIT([simactivityservice],[1.0.1],[emane at adjacent link dot com])
 
 AC_CONFIG_SRCDIR([src])
 
