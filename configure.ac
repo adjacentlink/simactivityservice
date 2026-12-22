@@ -32,7 +32,7 @@ AC_COPYRIGHT([
  See toplevel COPYING for more information.
 ])
 
-AC_INIT([simactivityservice],[0.0.3],[emane at adjacent link dot com])
+AC_INIT([simactivityservice],[1.0.1],[emane at adjacent link dot com])
 
 AC_CONFIG_SRCDIR([src])
 
@@ -102,6 +102,10 @@ AM_PATH_PYTHON([3.6])
 # check for rpmbuild
 AC_CHECK_PROG(HAVE_RPMBUILD, rpmbuild, true, false)
 AM_CONDITIONAL(HAVE_RPMBUILD,$HAVE_RPMBUILD)
+
+# check for dpkg-buildpackage
+AC_CHECK_PROG(HAVE_DEB, dpkg-buildpackage, true, false)
+AM_CONDITIONAL(HAVE_DEB,$HAVE_DEB)
 
 AC_CONFIG_FILES([Makefile
  include/Makefile
